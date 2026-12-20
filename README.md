@@ -74,7 +74,7 @@ From the repository root, create the environment using the provided `environment
 conda env create -f environment.yml
 ```
 
-This will create a conda environment named ssc.
+This will create a conda environment named `ssc`.
 
 #### 3. Activate the environment
 
